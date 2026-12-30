@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Head: metadata, SEO, social-preview tags, and shared assets. -->
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Bulbdak: Ramen Lamp | Arik Singh</title>
+    <link rel="canonical" href="https://ariksingh-dev.github.io/portfolio/bulbdak.html">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="theme-color" content="#0f1417">
+    <link rel="stylesheet" href="assets/css/style.css?v=28">
+
+    <meta name="description" content="Small-batch consumer product design and manufacturing project: Bulbdak customizable ramen lamp.">
+    <meta property="og:title" content="Bulbdak: Ramen Lamp | Arik Singh">
+    <meta property="og:description" content="Small-batch consumer product design and manufacturing project: Bulbdak customizable ramen lamp.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ariksingh-dev.github.io/portfolio/bulbdak.html">
+    <meta property="og:image" content="https://ariksingh-dev.github.io/portfolio/assets/images/project10_title.png">
+    <meta property="og:image:alt" content="Bulbdak project preview">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bulbdak: Ramen Lamp | Arik Singh">
+    <meta name="twitter:description" content="Small-batch consumer product design and manufacturing project: Bulbdak customizable ramen lamp.">
+    <meta name="twitter:image" content="https://ariksingh-dev.github.io/portfolio/assets/images/project10_title.png">
+</head>
+
+<!-- Body: visible page content starts here. -->
+<body class="page-project">
+    <!-- Shared header: logo, theme toggle, mobile nav toggle, and primary navigation. -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">Arik Singh</a>
+            <button id="theme-toggle" aria-label="Toggle Light/Dark Mode">
+                <span class="icon-sun">☀️</span>
+                <span class="icon-moon">🌙</span>
+            </button>
+            <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-nav">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav>
+                <ul id="site-nav">
+                    <li><a href="index.html">Work</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project title banner used at the top of each case-study page. -->
+    <div class="container project-detail-header">
+        <h1>Bulbdak: Customizable Ramen Lamp</h1>
+    </div>
+
+    <!-- Primary case-study narrative content. -->
+    <main class="container">
+        <div class="project-meta">
+            <p><strong>Date:</strong> August–December 2026</p>
+        </div>
+
+        <!-- Case-study section. The h2 inside names the topic for this block. -->
+        <section class="content-section">
+            <h2>Problem statement</h2>
+            <p>Another one of the requirements for my Integrated Product Design Master’s degree at University of Pennsylvania is to take a class called: How to Make Things. The final project in this class is to design, manufacture, package, and sell a small production run of consumer products. We developed Bulbdak, a customizable decorative lamp inspired by Korean instant ramen. The product combines a translucent silicone noodle top, interchangeable ramen toppings, RGB lighting, and playful packaging. The primary challenge was designing a product that could be manufactured consistently and economically using the fabrication processes available to us on campus, while maintaining a price point that was both profitable but also appropriate for a student market.</p>
+        </section>
+
+        <!-- Case-study section. The h2 inside names the topic for this block. -->
+        <section class="content-section">
+            <h2>My role</h2>
+            <p>Each team consisted of four students. Because of my previous experience in mechanical design and manufacturing at Triple Ring Technologies, I took on the role of team lead and was responsible for all the mechanical CAD (including the tooling we would eventually use to manufacture our parts). I was also responsible for dividing up the work amongst my teammates and making sure we were progressing towards having 24 fully assembled and packaged units by the beginning of December.</p>
+            <p>The original intent of Bulbdak was to make a lamp that not only looked like a cup of ramen but also had the ability to generate mist (to mimic the steam that comes out of a freshly prepared cup of ramen). We initially broke up the product into four key components: a 3D-printed cup that would house all our electronics, an ultrasonic atomizer with a water reservoir, a translucent silicone component that would resemble ramen noodles, and an RGB light that would illuminate the noodles from underneath. Separately, we wanted to give the end user the ability to customize their lamp by including a series of interchangeable ramen toppings (which we internally referred to as our “jiblets”).</p>
+            <p>My first order of business was establishing the overall mechanical architecture in SolidWorks. Because we were only making 24 units, it made much more economic sense to leverage off-the-shelf (OTS) electronics and design our custom mechanical components around them. We settled on an RGB LED puck light that came with a paired remote, which gave the end user the ability to change both the color and brightness of the lamp.</p>
+            <p>One of the nice things about the geometry of the puck light we selected was that it could effectively double as the base of our ramen cup. I designed the geometry at the bottom of our 3D-printed cup such that it would snap directly onto the puck light. In other words, we did not need any additional hardware (screws, adhesives, etc.) to assemble the two components. This also meant that once we had printed a cup, there was very little manual labor associated with installing the light.</p>
+            <p>Another aspect of the cup design that was a little tricky was developing the geometry for our sticker wrap. Because our cup was tapered (as opposed to being a perfect cylinder), the geometry of the sticker when laid flat was not simply a rectangle. The circumference at the top of the cup was larger than the circumference at the bottom, meaning the top and bottom edges of the unrolled sticker would have different arc lengths. I used CAD to develop an unrolled version of the outer surface of the cup and exported this geometry as a DXF file. I then passed this file on to my teammate who was responsible for the graphic design of our product so that she could develop the artwork around the actual geometry of the cup. The result is shown in <span class="figure-ref">the figure below</span> (the notch in the bottom right is to accommodate the cable coming out of our light module).</p>
+
+            <figure>
+                <img src="assets/images/cropped/image33_cropped.webp" alt="Figure &quot;Unrolled Bulbdak sticker for tapered cup surface&quot;" class="img-bulbdak-sticker" decoding="async" loading="lazy">
+                <figcaption>Unrolled Bulbdak sticker for tapered cup surface</figcaption>
+            </figure>
+
+            <p>For the first few weeks of the project, much of my time in SolidWorks was spent figuring out how to integrate the ultrasonic atomizer into the cup. In addition to the atomizer itself, we had to accommodate a small PCBA, a water reservoir, tubing, and the associated power cables. What we quickly discovered was that much of the internal geometry of our cup was being driven by the atomizer rather than the light itself. We also had to figure out how the end user would refill the water reservoir, how we would keep the water isolated from our electronics, and how we would route the mist through the silicone noodles.</p>
+            <p>Around the middle of November, I made the executive decision to remove the atomizer from our product entirely. Had we only been tasked with making one functional lamp by the end of the semester, I probably would have continued pursuing the atomizer functionality. Unfortunately, we still had to manufacture, assemble, and package approximately two dozen lamps in a relatively short period of time. Removing the atomizer allowed me to simplify the geometry of the cup considerably, reduce the number of line items on our BOM, and spend more time developing the manufacturing processes for the remaining components.</p>
+            <p>The next major mechanical design task I was responsible for was developing the geometry and tooling for our silicone noodles. There were a few things we wanted to accomplish with this component. First, we wanted the silicone to be translucent enough that the light could travel through it from underneath. At the same time, we wanted it to have enough of a yellow tint that it would still resemble ramen noodles when the light was turned off. Lastly, we wanted the surface of the silicone to have the texture and geometry of actual ramen noodles rather than simply being a flat yellow disc.</p>
+            <p>I used a combination of SolidWorks and Rhino to develop the geometry of the noodles and subsequently designed a two-part mold that we could manufacture using our FDM 3D printers. One of the advantages of using silicone for this component is that, unlike a rigid plastic part, the silicone can deform considerably during the demolding process. This gave me some flexibility with respect to the complexity of the noodle geometry and the presence of small undercuts that would otherwise make it difficult to remove a rigid part from a mold.</p>
+            <p>The other consideration when designing a mold like this is how the liquid silicone is going to fill the cavity. As silicone enters the mold, the air that was previously occupying that volume needs somewhere to escape. This becomes particularly important with a geometry like ours because of all the small features that make up the surface of the noodles. I incorporated vents into the mold geometry to give the displaced air a path out of the mold during the casting process, namely an entry and exit hole for each silicone top.</p>
+            <p>Initially, it would have been relatively straightforward to design a mold that could manufacture one silicone component at a time. However, one of the difficulties of working with two-part silicone is that the mold is effectively occupied for almost 24 hours while the silicone cures. Regardless of how quickly we could mix and pour the silicone, we would still be limited by how many parts we could cast simultaneously.</p>
+            <p>As a result, I designed a mold with four cavities (which we internally referred to as our “muffin tray” because of its resemblance to an actual muffin tray). One of the constraints that dictated the overall size of this mold was the size of the vacuum chamber available to us in our manufacturing lab. While it would have been nice to incorporate more cavities into a single mold, we still needed to be able to fit the tooling inside the chamber. The bottom and top halves of the four-cavity mold I designed are shown in <span class="figure-ref">the figure below</span>.</p>
+
+            <figure class="mobile-paired-figure">
+                <div class="image-row image-row-mobile-ratio image-row-mobile-ratio-bulbdak-mold">
+                    <img src="assets/images/cropped/image34_cropped.webp" alt="Figure &quot;Four cavity muffin tray bottom half&quot;" class="img-bulbdak-mold" decoding="async" loading="lazy">
+                    <img src="assets/images/cropped/image35_cropped.webp" alt="Figure &quot;Four cavity muffin tray top half&quot;" class="img-bulbdak-mold" decoding="async" loading="lazy">
+                </div>
+                <figcaption>Four cavity “muffin tray” bottom half (left) and top half (right)</figcaption>
+            </figure>
+
+            <p>The nice thing about manufacturing our own tooling using FDM 3D printing was that we were not particularly constrained by the cost or lead time associated with iterating on our mold design. Unlike a machined mold, which would typically require us to work with an outside vendor and commit to a particular geometry well in advance of production, I could update the geometry in SolidWorks and have another iteration of the mold printing that same day. We continued to iterate on our four-cavity mold as late as the beginning of December.</p>
+            <p>Another interesting aspect of working with silicone is the difference between its pot life and its cure time. Once you mix the two parts of the silicone together, you have a relatively short window of time (known as its pot life) to mix in any pigments, remove trapped air, and get the silicone into the mold before it begins to become too viscous to work with. Conversely, once the silicone is inside the mold, you have to wait one full day before you can demold the parts and reuse the tooling.</p>
+            <p>Because we had two four-cavity molds, we were able to manufacture up to eight silicone noodle components at a time. In other words, for our intended production run of 24 lamps, we only needed to go through three full casting cycles rather than 24 individual casting cycles. One thing that was still somewhat difficult to control across these batches was the consistency of the yellow pigment in the silicone. We wanted the noodles to look like the same shade of yellow across all of our lamps while also maintaining enough translucency for the light to travel through them.</p>
+            <p>Separately, I was responsible for all the laser cutting and sticker cutting for our team. Our interchangeable ramen toppings consisted of six different items (egg, seaweed, green onions, fishcake, chashu, and chopsticks). Rather than permanently attaching these components to the silicone during assembly, we wanted the end user to be able to arrange the toppings themselves, which effectively made our product a small lamp-building kit.</p>
+            <p>For the acrylic toppings, we leveraged a process we had learned earlier in the semester called backpainting. The idea behind backpainting is that instead of painting the front surface of a piece of acrylic, you paint the back surface and view the artwork through the acrylic itself. The nice thing about this process is that the finished component retains the glossy surface finish of the acrylic, regardless of the surface finish of the paint behind it.</p>
+            <p>One of the tricky aspects of backpainting with multiple colors is that the order in which you apply the colors is essentially the opposite of how you would traditionally paint something. Because the first layer of paint is the one closest to the viewer, any details that need to appear in the foreground of the artwork must be accounted for before applying the subsequent colors. This requires some thought when preparing the artwork for the laser cutter and determining the order of operations for each color.</p>
+            <p>Once our team’s de facto graphic designer had established the artwork for each of the toppings, I was responsible for preparing the files for the laser cutter and performing all the laser cutting. Because each lamp came with six interchangeable toppings, our intended production run of 24 lamps required us to manufacture 144 individual topping components. While each of these components was relatively small, the amount of manual labor associated with manufacturing them was not insignificant, especially because we rigorously post-processed each one to be free of burns, extra paint, and jagged edges.</p>
+            <p>I was also responsible for laser cutting our cardstock packaging, which was inspired by the way instant ramen cups are often packaged. In addition to the laser cutting, I cut 24 of our unrolled tapered cup stickers using white sticker material and another 24 stickers for our packaging using clear sticker material. Between the 3D printing, silicone casting, backpainting, laser cutting, and sticker cutting, we ended up leveraging much of what we had learned throughout the semester to manufacture a single product. The result of all these manufacturing processes coming together is shown in <span class="figure-ref">the figures below</span>.</p>
+
+            <figure class="mobile-paired-figure">
+                <div class="image-row image-row-mobile-fill">
+                    <img src="assets/images/cropped/image36_cropped.webp" alt="Figure &quot;Single Bulbdak Lamp, White Background&quot;" class="img-bulbdak-lamp" decoding="async" loading="lazy">
+                    <img src="assets/images/cropped/image37_cropped.webp" alt="Figure &quot;Single Bulbdak Lamp, In the Dark&quot;" class="img-bulbdak-lamp" decoding="async" loading="lazy">
+                </div>
+                <figcaption>Single Bulbdak Lamp, White Background (Left), In the Dark (Right)</figcaption>
+            </figure>
+
+            <figure>
+                <img src="assets/images/cropped/image38_cropped.webp" alt="Figure &quot;All Manufactured Lamps, with Labeled Packaging&quot;" class="img-bulbdak-all" decoding="async" loading="lazy">
+                <figcaption>All Manufactured Lamps, with Labeled Packaging</figcaption>
+            </figure>
+        </section>
+
+        <!-- Case-study section. The h2 inside names the topic for this block. -->
+        <section class="content-section">
+            <h2>Project outcome</h2>
+            <p>By the end of the semester, our team successfully manufactured, assembled, and packaged 22 Bulbdak lamps for sale (we made 24 but one was for display during the sale and the other was for the teaching team for our grade/evaluation).</p>
+            <p>Our final deliverable was somewhat different from what we had envisioned at the beginning of the project because we eliminated the atomizer functionality. However, we were able to retain the other key features of our original concept, including the translucent silicone noodles, remote-controlled RGB lighting, and interchangeable ramen toppings.</p>
+            <p>At the end-of-semester Holiday Market, we priced our lamps at $40 and sold 15 units in the span of two hours, generating $600 in revenue. With a material cost of approximately $18 per lamp, we generated a profit of $20.87 per lamp sold after transaction fees, corresponding to a profit margin of approximately 52.2%. We successfully recouped the material costs of our entire production run, generating approximately $187 in profit before labor expenses, with seven additional lamps remaining in inventory.</p>
+            <p>Despite our relatively strong profit margin, the economics of manufacturing Bulbdak as a full-time business were not particularly favorable. Given that each lamp required approximately 1.5 hours of manual labor (excluding unattended 3D printing and silicone cure time), we were effectively making only $13.91 per labor hour for each lamp sold. Considering all the labor hours spent manufacturing our lamps and the actual financial return from the Holiday Market, that figure dropped to approximately $5.67 per labor hour (split four ways). This made us realize that, despite successfully designing a profitable product on a per-unit basis, Bulbdak was not a viable full-time business in its current form without significantly improving manufacturing efficiency, reducing material costs, or increasing the retail price.</p>
+        </section>
+
+    </main>
+
+    <!-- Related-project rail shown beneath each case study. -->
+    <section class="more-work-section">
+        <div class="container">
+            <h2>More Work</h2>
+            <div id="dynamic-more-work" class="more-work-grid">
+                <div class="project-fallback-card">
+                    <p class="section-kicker">Project Directory</p>
+                    <p>If the interactive More Work cards do not load, browse the full project directory instead.</p>
+                    <div class="project-fallback-actions">
+                        <a href="project-directory.html" class="button-link secondary">Open Project Directory</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shared footer: simple copyright wrapper used across the site. -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Arik Singh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Shared site behavior bundle. -->
+    <script src="assets/js/main.js?v=13" defer></script>
+</body>
+
+</html>

@@ -1072,6 +1072,24 @@ figcaption {
     --img-pantryos-final-desktop-width: 38%;
     --img-pantryos-final-landscape-width: 85%;
     --img-pantryos-final-portrait-width: 100%;
+
+    /* Bulbdak */
+    --img-bulbdak-sticker-desktop-width: 70%;
+    --img-bulbdak-sticker-landscape-width: 85%;
+    --img-bulbdak-sticker-portrait-width: 100%;
+
+    --img-bulbdak-mold-left-desktop-width: 44%;
+    --img-bulbdak-mold-right-desktop-width: 41.01%;
+    --img-bulbdak-mold-left-landscape-width: 48%;
+    --img-bulbdak-mold-right-landscape-width: 44.74%;
+
+    --img-bulbdak-lamp-desktop-width: 32%;
+    --img-bulbdak-lamp-landscape-width: 38%;
+    --img-bulbdak-lamp-portrait-width: 100%;
+
+    --img-bulbdak-all-desktop-width: 56%;
+    --img-bulbdak-all-landscape-width: 75%;
+    --img-bulbdak-all-portrait-width: 100%;
 }
 
 /* Responsive Image Classes (Desktop Default) */
@@ -1098,6 +1116,10 @@ figcaption {
 .img-pantryos-layout { width: var(--img-pantryos-layout-desktop-width); }
 .img-pantryos-node-red { width: var(--img-pantryos-node-red-desktop-width); }
 .img-pantryos-final { width: var(--img-pantryos-final-desktop-width); }
+.img-bulbdak-sticker { width: var(--img-bulbdak-sticker-desktop-width); }
+.img-bulbdak-mold { width: calc(50% - 10px); }
+.img-bulbdak-lamp { width: var(--img-bulbdak-lamp-desktop-width); }
+.img-bulbdak-all { width: var(--img-bulbdak-all-desktop-width); }
 
 .img-bom-template { width: calc(50% - 10px); }
 .img-intraox-sheath { width: var(--img-intraox-sheath-desktop-width); }
@@ -1120,6 +1142,9 @@ figcaption {
     width: var(--img-it-setup-desktop-width);
 }
 .image-row .img-windchill { width: var(--img-windchill-desktop-width); }
+.image-row .img-bulbdak-mold:first-child { width: var(--img-bulbdak-mold-left-desktop-width); }
+.image-row .img-bulbdak-mold:last-child { width: var(--img-bulbdak-mold-right-desktop-width); }
+.image-row .img-bulbdak-lamp { width: var(--img-bulbdak-lamp-desktop-width); }
 
 /* Mobile Landscape (Horizontal) */
 @media (max-height: 500px) and (orientation: landscape) {
@@ -1146,6 +1171,10 @@ figcaption {
     .img-pantryos-layout { width: var(--img-pantryos-layout-landscape-width); }
     .img-pantryos-node-red { width: var(--img-pantryos-node-red-landscape-width); }
     .img-pantryos-final { width: var(--img-pantryos-final-landscape-width); }
+    .img-bulbdak-sticker { width: var(--img-bulbdak-sticker-landscape-width); }
+    .img-bulbdak-mold { width: calc(50% - 10px); }
+    .img-bulbdak-lamp { width: var(--img-bulbdak-lamp-landscape-width); }
+    .img-bulbdak-all { width: var(--img-bulbdak-all-landscape-width); }
     
     .img-bom-template { width: calc(50% - 10px); }
     .img-intraox-sheath { width: var(--img-intraox-sheath-landscape-width); }
@@ -1159,6 +1188,9 @@ figcaption {
     .image-row .img-lapox-dvt:first-child { width: var(--img-lapox-dvt-wide-landscape-width); }
     .image-row .img-lapox-dvt:last-child { width: var(--img-lapox-dvt-narrow-landscape-width); }
     .image-row .img-windchill { width: var(--img-windchill-landscape-width); }
+    .image-row .img-bulbdak-mold:first-child { width: var(--img-bulbdak-mold-left-landscape-width); }
+    .image-row .img-bulbdak-mold:last-child { width: var(--img-bulbdak-mold-right-landscape-width); }
+    .image-row .img-bulbdak-lamp { width: var(--img-bulbdak-lamp-landscape-width); }
 
     /* Use existing mobile percentage variable for contact profile on landscape */
     .profile-photo {
@@ -1191,8 +1223,10 @@ figcaption {
     .img-pantryos-layout { width: var(--img-pantryos-layout-portrait-width); }
     .img-pantryos-node-red { width: var(--img-pantryos-node-red-portrait-width); }
     .img-pantryos-final { width: var(--img-pantryos-final-portrait-width); }
+    .img-bulbdak-sticker { width: var(--img-bulbdak-sticker-portrait-width); }
+    .img-bulbdak-all { width: var(--img-bulbdak-all-portrait-width); }
     
-    .img-bom-template, .img-lapox-dvt, .img-it-setup, .img-intraox-sheath {
+    .img-bom-template, .img-lapox-dvt, .img-it-setup, .img-intraox-sheath, .img-bulbdak-mold, .img-bulbdak-lamp {
         max-height: none;
         width: 100%;
         height: auto;
@@ -1258,6 +1292,14 @@ figcaption {
 
     .image-row-mobile-ratio-lapox .img-lapox-dvt:last-child {
         width: calc((100% - 4px) * 0.2034);
+    }
+
+    .image-row-mobile-ratio-bulbdak-mold .img-bulbdak-mold:first-child {
+        width: calc((100% - 4px) * 0.5176);
+    }
+
+    .image-row-mobile-ratio-bulbdak-mold .img-bulbdak-mold:last-child {
+        width: calc((100% - 4px) * 0.4824);
     }
 
     /* Use existing mobile percentage variable for contact profile on portrait */
