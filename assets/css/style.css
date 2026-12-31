@@ -23,6 +23,10 @@
     --accent-shadow: rgba(70, 184, 255, 0.24);
     --figure-ref-color: #ffb347;
     --link-color: var(--blue-light);
+    --link-hover-color: var(--figure-ref-color);
+    --link-hover-border: rgba(255, 179, 71, 0.42);
+    --link-hover-glow-inset: rgba(255, 179, 71, 0.18);
+    --link-hover-glow-ring: rgba(255, 179, 71, 0.14);
     --nav-color: rgba(244, 247, 250, 0.72);
     --font-heading: 'Space Grotesk', sans-serif;
     --font-body: 'Manrope', sans-serif;
@@ -58,6 +62,10 @@ body.light-theme {
     --accent-shadow: rgba(12, 118, 188, 0.16);
     --figure-ref-color: #5a855f;
     --link-color: var(--blue-dark);
+    --link-hover-color: var(--figure-ref-color);
+    --link-hover-border: rgba(90, 133, 95, 0.42);
+    --link-hover-glow-inset: rgba(90, 133, 95, 0.18);
+    --link-hover-glow-ring: rgba(90, 133, 95, 0.14);
     --nav-color: rgba(18, 32, 42, 0.72);
     --shadow-lg: 0 28px 70px rgba(79, 99, 117, 0.14);
     --shadow-md: 0 16px 34px rgba(79, 99, 117, 0.12);
@@ -142,7 +150,7 @@ a {
 }
 
 a:hover {
-    color: var(--accent-color);
+    color: var(--link-hover-color);
 }
 
 img {
@@ -825,7 +833,7 @@ nav a.active {
 }
 
 .content-section p a:hover {
-    color: var(--accent-warm);
+    color: var(--link-hover-color);
 }
 
 .content-section h2 {
@@ -1404,13 +1412,13 @@ figcaption {
 }
 
 .contact-link.linkedin:hover {
-    color: var(--accent-warm);
-    border-color: rgba(255, 179, 71, 0.42);
-    box-shadow: inset 0 0 0 1px rgba(255, 179, 71, 0.18), 0 0 0 4px rgba(255, 179, 71, 0.14);
+    color: var(--link-hover-color);
+    border-color: var(--link-hover-border);
+    box-shadow: inset 0 0 0 1px var(--link-hover-glow-inset), 0 0 0 4px var(--link-hover-glow-ring);
 }
 
 .contact-link.linkedin:hover::before {
-    color: var(--accent-warm);
+    color: var(--link-hover-color);
 }
 
 .contact-link:hover,
@@ -1623,7 +1631,7 @@ footer .container {
 }
 
 .about-text a:hover {
-    color: var(--accent-warm);
+    color: var(--link-hover-color);
 }
 
 .about-text ul {
@@ -1786,7 +1794,7 @@ footer .container {
 }
 
 .thank-you-note a:hover {
-    color: var(--accent-warm);
+    color: var(--link-hover-color);
 }
 
 .thank-you-actions {
